@@ -1,0 +1,6 @@
+Sanitized configuration excerpt; this is metadata, not full source.
+
+implementation project(':opensdk')
+implementation project(':camera')
+implementation project(':stateview')
+implementation project(':floatingview')

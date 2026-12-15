@@ -1,0 +1,7 @@
+Sanitized metadata only; no implementation source is included.
+
+Original audited commit: 0469223fa0b3b65d5550a0d351270565a5537b78
+Private rebuild commit: b6cb649bbc33a62f7444bc45ca18d8216fb8ad37
+Verified package: virtual.camera.app
+Verified build commands: :app:tasks, :app:assembleDebug, :app:testDebugUnitTest
+Known unresolved runtime dependency: virtual.camera.camera:camera
